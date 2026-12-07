@@ -241,3 +241,8 @@ app.include_router(week6_router)
 # Week 7
 from week7 import router as week7_router  # noqa: E402
 app.include_router(week7_router)
+
+
+# Week 8
+from week8 import router as week8_router  # noqa: E402
+app.include_router(week8_router)
